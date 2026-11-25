@@ -7,8 +7,7 @@
 
 <em>BYOL0 — bring your own layer zero</em>
 
-**A build tool that assembles a Linux distribution onto ZFS root from the
-vendor's own package repositories — and the artifact OS that falls out of it.**
+**KLDLOAD has been simplified and MOVED ---> ZETTARACK.com for appliances and BootMASS.com for mass provisioning.**
 
 *Boot environments, air-gapped installs, and a snapshot before every package transaction.*
 
